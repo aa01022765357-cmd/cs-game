@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 진상 감별기",
+  "description": "신분증·쿠폰·영수증의 모순을 찾아 심야 편의점 손님을 승인·거절하는 근무 시뮬레이션 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
